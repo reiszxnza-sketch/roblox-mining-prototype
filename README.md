@@ -16,6 +16,15 @@ The project was developed with substantial help from **Astra 2 and Sol** as AI c
 
 > **Public portfolio scope:** This repository presents a high-level overview and selected non-sensitive material. It does **not** contain the complete Roblox place, full source code, private configuration, or all game assets.
 
+## Files in this public repository
+
+| File | Purpose |
+| --- | --- |
+| `README.md` | Project description, systems observed in the original file, and review scope |
+| `docs/ARCHITECTURE_OVERVIEW.md` | Conceptual map of the gameplay areas, without internal implementation details |
+| `examples/MiningCycleSample.luau` | Short educational adaptation of the mining and selling loop; **not the original game module** |
+| `examples/README.md` | Explains what the code sample includes and omits |
+
 ## Project specifications
 
 | Item | Description |
