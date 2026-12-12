@@ -71,3 +71,7 @@ I used this project to test whether a larger mining-game idea could be represent
 
 This description is based on inspection of the `.rbxl` file and its embedded Luau scripts. I have **not verified a complete playthrough, DataStore behavior in a published experience, performance, or monetization flows**. The project should therefore be read as an experimental prototype rather than a finished game.
 
+## Repository limitation
+
+This public repository contains only selected base files and explanatory material. It does **not** include the complete game, its original `.rbxl` place, all source scripts, or a playable build.
+
