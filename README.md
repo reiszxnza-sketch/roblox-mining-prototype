@@ -1,1 +1,64 @@
-# roblox-mining-prototype
+<h1 align="center">Maré de Prisma</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=6F89D8&center=true&vCenter=true&width=760&lines=Mar%C3%A9+de+Prisma+%7C+Roblox+Mining+Prototype;An+Experimental+Game+Built+with+AI+Assistance;Mine+%E2%86%92+Collect+%E2%86%92+Sell+%E2%86%92+Explore" alt="Animated project title: Maré de Prisma, Roblox mining prototype" />
+</p>
+
+<p align="center"><strong>Experimental Roblox game prototype · Personal learning project · Luau</strong></p>
+
+---
+
+## Overview
+
+**Maré de Prisma** is a mining game prototype created to test a complete gameplay concept in Roblox Studio. The project combines mineral extraction, inventory limits, sales, equipment upgrades, exploration, and visual guidance inside a themed world called **Arquipélago**.
+
+The project was developed with substantial help from **Astra 2 and Sol** as AI coding assistants. They supported the creation and revision of game code. **No AI model is integrated into the game or used during gameplay.** This repository presents a development experiment, not a commercial release.
+
+> **Public portfolio scope:** This repository presents a high-level overview and selected non-sensitive material. It does **not** contain the complete Roblox place, full source code, private configuration, or all game assets.
+
+## Project specifications
+
+| Item | Description |
+| --- | --- |
+| Platform | Roblox |
+| Development environment | Roblox Studio |
+| Language | Luau |
+| Project category | Personal experimental prototype |
+| Core focus | Mining loop, progression, interface, and game-system organization |
+| AI use | Assistance during prototyping and code iteration; no in-game AI integration |
+
+## Gameplay structure
+
+The code defines a loop in which a player **mines blocks, collects minerals, manages bag capacity, sells cargo for coins, and uses progression systems to explore additional areas**. The original place file includes game-world objects, interface elements, and scripts for this flow.
+
+The rule module defines **six zones** — Enseada de Menta, Cânion Tangerina, Bosque Chiclete, Caldeira Boreal, Fundição Solar, and Jardim das Nuvens — and **18 named minerals**. It also defines six pickaxe tiers, bag upgrades, mineral values, health values, and access requirements. These figures describe the project data found in the file; they are not a claim that every path has been playtested.
+
+### Systems identified in the project
+
+- **Mining:** server-side handling of mining requests, block state, rewards, and player proximity.
+- **Economy:** mineral values, cargo sales, coins, equipment purchases, and bag upgrades.
+- **Progression:** zone access, discoveries, objectives, and route-related milestones.
+- **Equipment:** pickaxe attributes, tool presentation, and upgrade rules.
+- **Companions and collectibles:** pets, geodes, relics, and collection-related rules.
+- **Interface:** client-side panels, prompts, visual feedback, navigation, and guidance.
+- **Player data:** a profile module with Roblox DataStore logic for loading and saving progress.
+
+## Architecture overview
+
+| Area | General responsibility |
+| --- | --- | --- |
+| Player-facing logic | Input, interface, camera, guidance, and visual feedback |
+| Shared game rules | Progression values, equipment data, and reward calculations |
+| Server-side logic | Validating gameplay actions and updating player progress |
+| World and interface | Mine areas, stations, prompts, and visual presentation |
+
+The original project separates player-facing behavior from server-side decisions. This overview explains the design at a conceptual level without publishing implementation details or a playable copy of the place.
+
+## Purpose and development process
+
+I used this project to test whether a larger mining-game idea could be represented as a playable prototype with a consistent world, systems, and interface. I directed the concept and used AI-assisted coding to explore implementation and iterate on the result. The work is presented as a **prototype for learning and testing**, with its AI-assisted development stated openly.
+
+## Review scope
+
+This description is based on inspection of the `.rbxl` file and its embedded Luau scripts. I have **not verified a complete playthrough, DataStore behavior in a published experience, performance, or monetization flows**. The project should therefore be read as an experimental prototype rather than a finished game.
+
