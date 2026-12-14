@@ -1,7 +1,7 @@
 <h1 align="center">Maré de Prisma</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=6F89D8&center=true&vCenter=true&width=760&lines=Mar%C3%A9+de+Prisma+%7C+Roblox+Mining+Prototype;An+Experimental+Game+Built+with+AI+Assistance;Mine+%E2%86%92+Collect+%E2%86%92+Sell+%E2%86%92+Explore" alt="Animated project title: Maré de Prisma, Roblox mining prototype" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=6F89D8&center=true&vCenter=true&width=760&lines=Mar%C3%A9+de+Prisma+%7C+Roblox+Mining+Prototype;An+AI-Generated+Prototype+for+Learning;Mine+%E2%86%92+Collect+%E2%86%92+Sell+%E2%86%92+Explore" alt="Animated project title: Maré de Prisma, Roblox mining prototype" />
 </p>
 
 <p align="center"><strong>Experimental Roblox game prototype · Personal learning project · Luau</strong></p>
@@ -12,7 +12,7 @@
 
 **Maré de Prisma** is a mining game prototype created to test a complete gameplay concept in Roblox Studio. The project combines mineral extraction, inventory limits, sales, equipment upgrades, exploration, and visual guidance inside a themed world called **Arquipélago**.
 
-The project was developed with substantial help from **Astra 2 and Sol** as AI coding assistants. They supported the creation and revision of game code. **No AI model is integrated into the game or used during gameplay.** This repository presents a development experiment, not a commercial release.
+**This is an AI-generated test project.** I used Astra 2 and Sol to study how a Roblox game prototype can be created with AI. **I did not write any of the project's code manually or integrate the systems myself.** No AI model is integrated into the game or used during gameplay. This is a learning experiment, not a commercial release.
 
 > **Public portfolio scope:** This repository presents a high-level overview and selected non-sensitive material. It does **not** contain the complete Roblox place, full source code, private configuration, or all game assets.
 
@@ -22,7 +22,7 @@ The project was developed with substantial help from **Astra 2 and Sol** as AI c
 | --- | --- |
 | `README.md` | Project description, systems observed in the original file, and review scope |
 | `docs/ARCHITECTURE_OVERVIEW.md` | Conceptual map of the gameplay areas, without internal implementation details |
-| `examples/MiningCycleSample.luau` | Short educational adaptation of the mining and selling loop; **not the original game module** |
+| `examples/MiningCycleSample.luau` | AI-assisted illustrative sample of the mining and selling loop; **not code I wrote or an original game module** |
 | `examples/README.md` | Explains what the code sample includes and omits |
 
 ## Project specifications
@@ -34,7 +34,7 @@ The project was developed with substantial help from **Astra 2 and Sol** as AI c
 | Language | Luau |
 | Project category | Personal experimental prototype |
 | Core focus | Mining loop, progression, interface, and game-system organization |
-| AI use | Assistance during prototyping and code iteration; no in-game AI integration |
+| AI use | AI generated the prototype code; I did not write code manually or integrate the systems; no in-game AI integration |
 
 ## Gameplay structure
 
@@ -65,7 +65,7 @@ The original project separates player-facing behavior from server-side decisions
 
 ## Purpose and development process
 
-I used this project to test whether a larger mining-game idea could be represented as a playable prototype with a consistent world, systems, and interface. I directed the concept and used AI-assisted coding to explore implementation and iterate on the result. The work is presented as a **prototype for learning and testing**, with its AI-assisted development stated openly.
+I used this project as a test to study how AI can generate a Roblox game prototype and how the resulting project can be inspected and documented. The code and systems were generated with AI; **I did not write any lines of code or integrate the project manually**. This repository presents my study of the generated prototype, not a claim of manual programming or a finished game.
 
 ## Review scope
 
